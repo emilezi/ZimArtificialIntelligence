@@ -1,0 +1,105 @@
+body{
+    background-color: rgb(135,206,250);
+    font-family: serif;
+  	margin: 0px;
+	}
+
+@font-face {
+    font-family: 'Prixma';
+    src: url('../static/font/Prixma-Bold.otf') format('truetype'),
+    url('../static/font/Prixma-BoldItalic.otf') format('truetype'),
+    url('../static/font/Prixma-Italic.otf') format('truetype'),
+    url('../static/font/Prixma-Regular.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    }
+
+h1{
+  font-family: Prixma,Times,serif;
+}
+
+h2{
+  font-family: Prixma,Times,serif;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background-color: #f1f3f4;
+  border-radius: 50px; /* Effet pilule moderne */
+  padding: 5px 15px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.search-form:focus-within {
+  background-color: #fff;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 8px 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-btn {
+  background-color: #f1f3f4;
+  border: none;
+  border-radius: 50px; /* Effet pilule moderne */
+  padding: 5px;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  transition: color 0.2s;
+}
+
+.search-btn:hover {
+  color: #007bff;
+}
+
+.svg{
+    width:41px;
+    height: 41px;
+}
+
+#search-box{
+    text-align:center;
+    width: 80%;
+    margin: 0 8%;
+    padding: 10px 10px;
+    color: black;
+}
+
+#message-box{
+    text-align:center;
+    margin: 0 8%;
+    padding: 10px 10px;
+    border-radius: 50px;
+    background-color: white;
+    color: black;
+}
+
+.message-animation{
+    animation-name: message-animation;
+    animation-duration: 1s;
+}
+
+@keyframes message-animation{
+    from{
+        margin: 5% 8%;
+        opacity: 0;
+    }
+    100%{
+        opacity: 100%;
+    }
+    }

@@ -5,21 +5,18 @@ body{
 	}
 
 @font-face {
-    font-family: 'Prixma';
-    src: url('../static/font/Prixma-Bold.otf') format('truetype'),
-    url('../static/font/Prixma-BoldItalic.otf') format('truetype'),
-    url('../static/font/Prixma-Italic.otf') format('truetype'),
-    url('../static/font/Prixma-Regular.otf') format('truetype');
+    font-family: 'squares';
+    src: url('../static/font/squares.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     }
 
 h1{
-  font-family: Prixma,Times,serif;
+  font-family: squares,Times,serif;
 }
 
 h2{
-  font-family: Prixma,Times,serif;
+  font-family: squares,Times,serif;
 }
 
 .search-form {
@@ -74,19 +71,27 @@ h2{
 
 #search-box{
     text-align:center;
-    width: 80%;
-    margin: 0 8%;
+    width: 85%;
+    margin: 0 5%;
     padding: 10px 10px;
     color: black;
 }
 
 #message-box{
     text-align:center;
-    margin: 0 8%;
+    margin: 0 5%;
     padding: 10px 10px;
     border-radius: 50px;
     background-color: white;
     color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-animation{
+    animation-name: text-animation;
+    animation-duration: 3s;
 }
 
 .message-animation{
@@ -94,9 +99,18 @@ h2{
     animation-duration: 1s;
 }
 
+@keyframes text-animation{
+    from{
+        width: 10%
+    }
+    100%{
+        width: 100%;
+    }
+    }
+
 @keyframes message-animation{
     from{
-        margin: 5% 8%;
+        margin: 3% 5%;
         opacity: 0;
     }
     100%{
